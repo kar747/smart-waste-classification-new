@@ -1,0 +1,14 @@
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+data/dataset-resized/
+data/TrashNet/
+*.zip
+
+.DS_Store
+Thumbs.db
