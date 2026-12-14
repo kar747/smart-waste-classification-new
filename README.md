@@ -183,9 +183,7 @@ The experimental results are available in the `results/` directory.
 ## 7. Conclusion
 
 This project explored the use of custom Convolutional Neural Networks for waste classification.
-
-Two CNN architectures were implemented and evaluated. The baseline CNN with two convolutional layers achieved better results than the deeper CNN in this experiment.
-
+Two CNN architectures were implemented and evaluated. The deeper CNN with three convolutional layers achieved better results than the baseline CNN in this experiment.
 The project provided practical experience with image preprocessing, CNN architecture design, model training, evaluation, feature visualization, and real-world image prediction.
 
 ## 8. References
