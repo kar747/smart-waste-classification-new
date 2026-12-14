@@ -98,17 +98,12 @@ Both CNN models were evaluated using the same test dataset of 380 images.
 | Test Loss | 1.02 | 1.1206 |
 
 ### Results Analysis
+Model 2 achieved better overall performance than Model 1.
 
-Model 1 achieved better overall performance than Model 2.
+- Model 1 achieved 62.37% test accuracy and a Macro-F1 score of 0.5824.
+- Model 2 achieved 64.74% test accuracy and a Macro-F1 score of 0.6151.
 
-- Model 1 achieved 63.42% test accuracy.
-- Model 1 achieved a Macro-F1 score of 0.6038.
-- Model 2 achieved 56.84% test accuracy.
-- Model 2 achieved a Macro-F1 score of 0.5511.
-
-The deeper CNN did not improve classification performance in this experiment. The baseline CNN performed better on the test dataset.
-
-Therefore, Model 1 was the better-performing model in this experiment.
+The deeper CNN performed better in this experiment, showing that the additional convolutional layer improved classification performance on the test dataset.
 
 ## 5. Project Structure
 
