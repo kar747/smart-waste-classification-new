@@ -95,7 +95,6 @@ Both CNN models were evaluated using the same test dataset of 380 images.
 |---|---:|---:|
 | Test Accuracy | 62.37% | 64.74% |
 | Macro-F1 Score | 0.5824 | 0.6151 |
-| Test Loss | 1.02 | 1.1206 |
 
 ### Results Analysis
 Model 2 achieved better overall performance than Model 1.
