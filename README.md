@@ -93,8 +93,8 @@ Both CNN models were evaluated using the same test dataset of 380 images.
 
 | Metric | Model 1 (2 Conv Layers) | Model 2 (3 Conv Layers) |
 |---|---:|---:|
-| Test Accuracy | 63.42% | 56.84% |
-| Macro-F1 Score | 0.6038 | 0.5511 |
+| Test Accuracy | 62.37% | 64.74% |
+| Macro-F1 Score | 0.5824 | 0.6151 |
 | Test Loss | 1.02 | 1.1206 |
 
 ### Results Analysis
