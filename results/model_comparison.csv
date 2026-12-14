@@ -1,3 +1,4 @@
 Metric,Model 1 (2 Conv Layers),Model 2 (3 Conv Layers)
-Test Accuracy,62.37%,64.74%
-Macro-F1,0.5824,0.6151
+Test Loss,1.0093,0.9856
+Test Accuracy,62.63%,62.37%
+Macro-F1,0.6085,0.6065
